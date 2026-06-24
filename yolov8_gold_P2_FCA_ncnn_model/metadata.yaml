@@ -1,0 +1,12 @@
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: Person
+  1: Car
+  2: Cyclist
+  3: Van
+  4: Truck
